@@ -1,1 +1,7 @@
-Welcome to the tech-journal wiki!
+# Erik's Tech Journal
+## Course Journal
+* [[SYS-140]]
+
+***
+
+# Topics
