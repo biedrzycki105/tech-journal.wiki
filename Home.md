@@ -6,7 +6,7 @@
 
 # Topics
 * [[Command Line]]
-* [[Software]]
+* [[Operating Systems]]
 * [[Hardware]]
 * [[Networking]]
  
