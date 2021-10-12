@@ -1,0 +1,52 @@
+### Week 1
+
+Number systems are used to represent how information is processed in a computer. The binary number system uses only the digits 1 and 0 to represent information. The binary number system is the "Base 2" system, meaning that a digit can never reach the value of 2. The number must be built upon from the left instead of becoming 2. It is similar to the decimal system in that when a number reaches a value higher than 9, the digit to the left increases by 1 and the digit on the right is reset to 0. To convert binary notation to decimal notation, raise 2 to the nth power where n equals the number of bits in the word. Then subtract 1. A computer word is a set of information that a computer can process at one time. Computer words can reach up to 64 bits, so it can be bothersome to write every piece of data in binary. While it may seem easier to convert binary to decimal, there is actually a better number system to convert binary to and that is hexadecimal. Binary is often shown as groups of 4 bits. The decimal system is the "Base 10" system, and 10 is not divisible by 4, so we have a number system with a base divisible by 4. The hexadecimal system takes those groups of 4 bits and turns it into a single character. For example, 1111 in binary would be simply shown as the letter F in hexadecimal notation. The hexadecimal system uses digits 0-9 and letters A-F. "A" in decimal notation is 10, "B"  is 11, "C" is 12, and so on. The same rules apply for the decimal system that apply for the other two systems in that the number 0 is considered significant. If 0 is all the way to the left of a number, it has no value. If 0 is to the right of a digit, it means that digit is more than one place from the next digit. For example, 014 equals 14, but 104 does not equal 14. In binary, another example would be 0011 equals 0000 0011, but 1000 0010 does not equal 0011. Negative values also exist in these number systems and they use something called "two's complement encoding". When the very first bit in a word is 1, also known as the most significant bit, this denotes a negative number.
+
+### Week 2
+
+* Processor Overview
+  * Central Processing Unit (CPU)
+  * Executes instructions, performs calculations, and coordinates input/output operations
+  * Motherboard and CPU are built with certain specs and depend on each other to work efficiently
+* Processor Basics
+  * Basics
+    * Speeds measured in gigahertz (GHz)
+    * Processors used to be only able to process 16 bits of information at a time, but now they can process 64 or 128 bits at one time
+  * Buses
+    * Electronic lines that send information through 1’s and 0’s
+    * Lines that send data within the CPU are known as the internal data bus
+    * 1 line per bit in internal data bus
+    * External data bus is path between CPU and other devices
+  * Pipeline
+    * Processors have multiple internal data buses (pipelines) to make processing go faster
+    * Pipelines allow for multi-tasking
+* Cache
+  * Registers temporarily hold calculations, data, or instructions
+  * Instructions that CPU needs to follow is either in cache, MOBO memory, or hard drive
+  * Cache provides fast access to certain information in memory to keep data moving efficiently
+  * Performance depends on efficiency of cache controller
+* Clocking
+  * Clock speed illustrated as sine wave
+  * Measures speed of transmission of 1’s and 0’s to and from CPU
+  * Measured in GHz
+* Graphics Processing Unit (GPU)
+  * Prevents bottlenecking in CPU by processing video-related data
+  * Contain hundreds of small cores
+* Processor Cooling
+  * Fans blow hot air from CPU out the back of the case
+  * Heat sinks and liquid cooling both include absorbing heat through conduction and then releasing it out the back of the case
+* Chipsets
+  * MOBO chips that work with CPU
+  * Holds information about the MOBO’s capabilities and features
+  * Coordinates traffic to and from CPU and MOBO
+  * South bridge controls features and interfaces on MOBO
+* Guided Questions
+  * Pipelining seems to have many advantages, but one disadvantage may be that it can split up tasks too much. There may be more direct approaches to certain tasks that may become more complicated if more pipelines are open at the same time. Pipelining may not be effective if a computer is only used for small tasks. The calculator app requires less information to be sent than playing a video game. If someone only uses their PC as a calculator and word processor, there is almost no risk of bottlenecking, making pipelining not as effective.
+  * I use my personal computer mostly for schoolwork, but I do play video games on it occasionally. Because I play games that are more intensive on the CPU, an increase in RAM and cache would be more beneficial than more hard drive space. 
+
+
+### Week 3
+
+### Week 4
+
+### Week 5
