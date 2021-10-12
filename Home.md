@@ -2,6 +2,9 @@
 ## Course Journal
 * [[SYS-140]]
 
+## Reading Journal
+* [[SYS-140 Reading]]
+
 ***
 
 ## Topics
