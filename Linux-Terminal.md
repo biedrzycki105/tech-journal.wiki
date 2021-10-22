@@ -1,3 +1,8 @@
+* ls
+  * lists directories within current directory
+  * same as dir in Windows Command Prompt
+* pwd
+  * prints working (current) directory
 * cd 
   * change directory
 * mkdir  
