@@ -8,7 +8,8 @@
 ***
 
 ## Topics
-* [[Command Line]]
+* [[Windows Command Line]]
+* [[Linux Terminal]]
 * [[Operating Systems]]
 * [[Tools]]
 * [[Networking]]
