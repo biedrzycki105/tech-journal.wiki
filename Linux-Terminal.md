@@ -14,7 +14,7 @@
 * cat
   * returns contents of a file
 * echo
-  * displays output on screen
+  * returns a certain output
 * cat example-1.txt >> example-2.txt
   * grabs text from example-1 and adds it onto example-2
 * cat example-1.txt > example-2.txt
