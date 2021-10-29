@@ -19,3 +19,5 @@
   * grabs text from example-1 and adds it onto example-2
 * cat example-1.txt > example-2.txt
   * overwrites example-2 with contents from example-1
+* sudo apt install <app-name>
+  * used to install an app using Linux Terminal
