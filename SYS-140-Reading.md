@@ -2,7 +2,7 @@
 
 Number systems are used to represent how information is processed in a computer. The binary number system uses only the digits 1 and 0 to represent information. The binary number system is the "Base 2" system, meaning that a digit can never reach the value of 2. The number must be built upon from the left instead of becoming 2. It is similar to the decimal system in that when a number reaches a value higher than 9, the digit to the left increases by 1 and the digit on the right is reset to 0. To convert binary notation to decimal notation, raise 2 to the nth power where n equals the number of bits in the word. Then subtract 1. A computer word is a set of information that a computer can process at one time. Computer words can reach up to 64 bits, so it can be bothersome to write every piece of data in binary. While it may seem easier to convert binary to decimal, there is actually a better number system to convert binary to and that is hexadecimal. Binary is often shown as groups of 4 bits. The decimal system is the "Base 10" system, and 10 is not divisible by 4, so we have a number system with a base divisible by 4. The hexadecimal system takes those groups of 4 bits and turns it into a single character. For example, 1111 in binary would be simply shown as the letter F in hexadecimal notation. The hexadecimal system uses digits 0-9 and letters A-F. "A" in decimal notation is 10, "B"  is 11, "C" is 12, and so on. The same rules apply for the decimal system that apply for the other two systems in that the number 0 is considered significant. If 0 is all the way to the left of a number, it has no value. If 0 is to the right of a digit, it means that digit is more than one place from the next digit. For example, 014 equals 14, but 104 does not equal 14. In binary, another example would be 0011 equals 0000 0011, but 1000 0010 does not equal 0011. Negative values also exist in these number systems and they use something called "two's complement encoding". When the very first bit in a word is 1, also known as the most significant bit, this denotes a negative number.
 
-### Week 2
+### Week 2 (A+ Textbook)
 
 * Processor Overview
   * Central Processing Unit (CPU)
@@ -50,3 +50,39 @@ Number systems are used to represent how information is processed in a computer.
 ### Week 4
 
 ### Week 5
+
+### Week 6 (A+ Textbook)
+
+* Computer Management Console
+* Managing Services And Applications
+* Overview of the Windows Boot Process
+* Recovery Console
+* Advanced Boot Options/Startup Settings Menu
+* System Configuration Utility
+* Task Manager
+* Guided Questions
+
+### Week 8
+
+* Difference Between Serial and Parallel Transmission
+* Data Transmission – Parallel vs Serial
+* Guided Questions
+
+### Week 9 (A+ Textbook)
+
+* Networking Overview
+  * A network is two or more computers that are able to communicate with each other
+  * Can be wired or wireless
+  * Networks are typically categorized by size
+    * Personal Area Network - A connection directly between two devices (i.e. Bluetooth device to PC); smallest size
+    * Local Area Network - A group of devices connected to each other (i.e. several workstations at a company office)
+    * Metropolitan Area Network - Multiple LANs within the same city. Ethernet networks are connected to each other wirelessly or with fiber (i.e. Brimfield Safety Complex, Town Hall, and Town Annex are all connected)
+    * Wide Area Network - Network over a larger geographical area (i.e. Cellular service is provided by connecting to one huge network)
+* Network Topologies
+  * Bus - 
+* The OSI Model
+* The TCP/IP Model
+* Network Addressing
+* More IPv4 Addressing
+* Network Troubleshooting
+* Guided Questions
