@@ -77,12 +77,36 @@ Number systems are used to represent how information is processed in a computer.
     * Personal Area Network - A connection directly between two devices (i.e. Bluetooth device to PC); smallest size
     * Local Area Network - A group of devices connected to each other (i.e. several workstations at a company office)
     * Metropolitan Area Network - Multiple LANs within the same city. Ethernet networks are connected to each other wirelessly or with fiber (i.e. Brimfield Safety Complex, Town Hall, and Town Annex are all connected)
-    * Wide Area Network - Network over a larger geographical area (i.e. Cellular service is provided by connecting to one huge network)
+    * Wide Area Network - Network over a larger geographical area (i.e. Cellular service is provided by connecting to one huge network); largest size
 * Network Topologies
-  * Bus - 
+  * Bus - Computers are connected to a single line and there are two distinct endpoints. Data goes through each machine in the path to see if the computer address matches the destination address.
+  * Ring - Computers are connected in a ring. Similar to bus, but there are no endpoints.
+  * Star - One central device, like a switch, has several lines going out to connect several computers. Switch ports have their own collision domains while a hub makes collisions more likely
+  * Mesh - Similar to star, but computers are also connected directly to each other. Usually used for fault tolerance. If one line goes out, another line is available. 
 * The OSI Model
+  * Shows the path that data is transmitted through and how it is used
+  * Please Do Not Throw Sausage Pizza Away
+  * Please Do Not Tease Sexy Pamela Anderson (my teacher said never to use this one...shhhhhhh)
+  * Layers
+    * Application - Data - Data is used to do something. Gives software network capabilities. Firewalls operate at this layer
+    * Presentation - Data - Translator. Presents data from one place in a format the new place will understand.
+    * Session - Data - Establishing a synchronous connection and communication is working properly
+    * Transport - Segments - Reliability and error detection/correction. Has protocols to determine how data is sent (hence Transport layer) 
+    * Network - Packets - Frames turned to packets. Routers are network layer. Uses IP addresses. Sends data to networks rather than individual devices.
+    * Data Link - Frames - Bits are chunked into frames. Switches operate at Layer 2. Uses MAC addresses.
+    * Physical - Bits - Includes data media (cables), connectors, voltage levels, etc.
 * The TCP/IP Model
+  * Armadillos Take In New Ants
+  * Layers
+    * Application - Layers 5, 6, 7. Protocols include HTTP (80), HTTPS (443), POP, SMTP (25), IMAP, DNS (53), Telnet (23), FTP (20-21), TFTP (69), SNMP (161-162), and more
+    * Transport - TCP and UDP, adds port numbers to headers so that the data knows where to go after it has reached the destination network address.
+    * Internet - IP Addresses
+    * Network Access - Preps data to be transported. Involves layers 1, 2, and 3 of OSI Model. Puts proper headers on packets to ensure a successful transmission. Determines media, creates unique source and destination MAC Addresses, etc.
 * Network Addressing
+  * 
 * More IPv4 Addressing
+  * 
 * Network Troubleshooting
+  * 
 * Guided Questions
+  * 
