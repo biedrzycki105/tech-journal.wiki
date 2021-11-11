@@ -103,10 +103,25 @@ Number systems are used to represent how information is processed in a computer.
     * Internet - IP Addresses
     * Network Access - Preps data to be transported. Involves layers 1, 2, and 3 of OSI Model. Puts proper headers on packets to ensure a successful transmission. Determines media, creates unique source and destination MAC Addresses, etc.
 * Network Addressing
-  * 
+  * MAC Address - 48 bit hexadecimal number that is burned into the NIC and is unique to each physical device
+  * IPv6 - 128 bit hexadecimal number. Almost all computers have IPv6 addresses assigned to their NIC but there are few instances where it is needed. Link-local IPv6 can only communicate with addresses on the same network
+  * IPv4 - 32 bit decimal number, each octet separated by dots. Two parts to IPv4 address; network and host. IPv4 addresses are grouped into 5 classes, A-E. Class can be determined by first octet.
+    * A - 0-127; Private (10.x.x.x)
+    * B - 128-191; Private (172.16.x.x - 172.31.x.x)
+    * C - 192-223; Private (192.168.x.x)
 * More IPv4 Addressing
-  * 
+  * Separated into two parts; network and host. The subnet mask indicates what bits are network and which ones are host. For example, 255.255.255.0 means that 3 octets are part of the network address and that the last octet is for the hosts. Each octet has a max number of 255. If all host bits are turned on, that means that address is the broadcast address.  
 * Network Troubleshooting
-  * 
+  * START PHYSICAL! - Check link lights, cables, etc. It saves a lot of trouble later.
+  * Various commands are used to see just what is possible on the network. Certain commands focus on a specific function in the network. For example, nslookup uses DNS and can be used to troubleshoot your DNS server.
+  * [Windows Command Line]
+    * ping
+    * tracert
+    * ipconfig
+    * nslookup
+    * net
+    * netdom
 * Guided Questions
-  * 
+  * Champlain College's network is a LAN. The network is concentrated to a single campus and it has mainly the same purpose all over campus. Some can argue it is a MAN, but the only MANs I have worked with have connected different buildings that have different purposes (safety complex, school, town hall, etc.) At Champlain, all the buildings have the same overall purpose: education. The safety complex, on the other hand, is not going to use the network for the same purpose the elementary school will use it. While this may not be the way to define the difference between a MAN and a LAN, this is the difference between the two networks I have worked with that are the same physical size as Champlain's network.
+  * One pro to having a Class A address for the Champlain network would be that we can have 2^24 hosts (24 bits used for host addresses). There would never be a problem assigning addresses because we could not possibly run out with the size of the network we have here. One con would be that the network would be very disorganized. There would be so much variation in addresses from one machine to another that we could not guess the physical location of a machine based on the address of the workstation. Also, without subnetting I would imagine QoS would take a large hit. 
+  * If a colleague could not connect to a website, the first thing I would check is the physical connection to the network (cables, adapter link lights, modem, router, etc.) If those are fine, I would ping another workstation on the network. If that does not work, I will look at ipconfig to ensure that they were assigned an IP address other than an APIPA. If they were assigned an address from the DHCP server, and their gateway is configured correctly, I will try nslookup to see if it is a DNS issue. If it is, I will call the ISP, or if I am in a work environment where I have access to the DNS configuration, I will begin to investigate that. If DNS isn't the issue, tracert will show me where in the process the connection is severed, assuming the data can leave my network.
