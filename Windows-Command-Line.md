@@ -18,3 +18,6 @@
 
 * hostname
   * displays the host name of the computer using a certain address
+
+* nslookup
+  * resolves domain names into IP addresses and vice versa
