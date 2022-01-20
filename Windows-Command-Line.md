@@ -5,6 +5,7 @@
   * displays IP address, MAC address, and other network info such as DNS server or default gateway addresses
   * /release - releases the IP address so that it is no longer in use. The computer no longer has an address on the network
   * /renew - sends a request for a new IP address
+  * /all - provides information on all network adapters recognized by the computers
 
 * tracert
   * displays all the hops data takes to reach a certain address
