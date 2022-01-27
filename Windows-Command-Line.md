@@ -1,5 +1,6 @@
 * ping
   * sends and receives ICMP packets to determine if a host is reachable
+  * -t - sends a persistent ping that only stops after hitting CTRL + C
 
 * ipconfig
   * displays IP address, MAC address, and other network info such as DNS server or default gateway addresses
