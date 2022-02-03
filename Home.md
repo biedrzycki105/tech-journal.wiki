@@ -2,8 +2,6 @@
 ## Course Journal
 * [[SYS-140]]
 * [[NET-150]]
-* [[SEC-250]]
-* [[FOR-100]]
 
 ## Reading Journal
 * [[SYS-140 Reading]]
