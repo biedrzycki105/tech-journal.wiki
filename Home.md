@@ -2,7 +2,6 @@
 ## Course Journal
 * [[SYS-140]]
 * [[NET-150]]
-* [[NET-215]]
 * [[SYS-255]]
 
 ## Reading Journal
