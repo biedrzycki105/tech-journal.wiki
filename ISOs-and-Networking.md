@@ -1,11 +1,11 @@
 ## ISOs and Networking
 
 ### Setup
-* Physical Devices
-  * SuperMicro Server
-    * 64GB RAM
-    * 500GB Storage
-  * 1 Ethernet Cable
-  * AC Power Adapter
+* SuperMicro Server
+  * 64GB RAM
+  * 500GB Storage
+  * ESXi Installed
+* Login to ESXi Host
 
-* Step-by-step
+### Step-by-step
+*  
