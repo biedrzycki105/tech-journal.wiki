@@ -48,7 +48,14 @@ We are going to rename the default datastore and add a folder called **_ISOs_**.
   * Next we need to add a port group. Go to the **_Port Groups_** tab and select **_Add port group_**
   * Name the port group and add it to the new virtual switch (In this case 480-WAN).
     * ![image](https://user-images.githubusercontent.com/90063737/214612745-fe317d6a-6739-474a-a6d0-8a36b8fcd390.png)
-  * A port group is a collection of virtual ports that allow for certain policies to be applied to them.
+  * A port group is a collection of virtual ports that allow for certain policies to be applied to them. Port groups make it possible to specify the particular connection type a set of VMs can run on. Some examples of configurations someone might want to make standard across a group of ports include:
+    * Virtual switch name
+    * VLAN IDs and policies for tagging and filtering
+    * Teaming policy
+    * Layer 2 security options
+    * Traffic shaping parameters
+    *  [VMware Virtual Networking Concepts](https://www.vmware.com/content/dam/digitalmarketing/vmware/en/pdf/techpaper/virtual_networking_concepts.pdf)
+
 
  
 
