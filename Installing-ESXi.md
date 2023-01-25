@@ -8,6 +8,7 @@
   * 2 Ethernet Cables
   * AC Power Adapter
   * USB Stick with ESXi Install Media
+
 * Step-by-step
   * Used AC Power Adapter to plug power supply into power source
   * Used 1 Ethernet cable to plug in IPMI Interface to the LAN.
