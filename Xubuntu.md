@@ -1,1 +1,1 @@
-*Xubuntu
+* Xubuntu
