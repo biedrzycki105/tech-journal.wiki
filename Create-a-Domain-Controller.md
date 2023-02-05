@@ -9,6 +9,7 @@
   * ISO directory created with ISOs present
   * [[480-FW]] configured
   * [[Xubuntu]] box created
+  * Windows Server ISO in ISOs folder
 * Login to ESXi Host
 
 ### Step-by-step
