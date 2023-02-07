@@ -13,12 +13,41 @@
 * Login to ESXi Host
 
 ### Step-by-step
-* Create a VM with the following specs:
-  * 2 CPU
-  * 4 GB RAM
-  * 90 GB Storage (Thin Provisioned)
-  * CD/ROM Drive: Datastore ISO > datastore-super27/ISOs/SW_DVD9_Win_Server_STD_CORE_2019_1909.4_64Bit_English_DC_STD_MLF_X22-29333.ISO
-* Go through Windows Server 2019 install wizard
-* Reboot
-* You will see a prompt to enter a new Administrator password. Instead, use Ctrl+Shift+F3 to boot into Audit Mode. Audit Mode allows you to customize your computer, add applications and device drivers, and test your computer in a Windows environment. It will look like this:
-  * ![image](https://user-images.githubusercontent.com/90063737/216848177-cf1fd9d8-3144-4f9c-a4c9-5f4949f431cb.png)
+* Building the VM
+  * Create a VM with the following specs:
+    * 2 CPU
+    * 4 GB RAM
+    * 90 GB Storage (Thin Provisioned)
+    * CD/ROM Drive: Datastore ISO > datastore-super27/ISOs/SW_DVD9_Win_Server_STD_CORE_2019_1909.4_64Bit_English_DC_STD_MLF_X22-29333.ISO
+  * Go through Windows Server 2019 install wizard
+  * Reboot
+  * You will see a prompt to enter a new Administrator password. Instead, use Ctrl+Shift+F3 to boot into Audit Mode. Audit Mode allows you to customize your computer, add applications and device drivers, and test your computer in a Windows environment. It will look like this:
+    * ![image](https://user-images.githubusercontent.com/90063737/216848177-cf1fd9d8-3144-4f9c-a4c9-5f4949f431cb.png)
+* Server Configurations
+  * Use the command `sconfig` to configure these settings:
+    * Manual updates (option 5)
+      * ![image](https://user-images.githubusercontent.com/90063737/217150607-e9dd1a22-caa1-46c0-9cef-c4d0697e58d8.png)
+    * Eastern Time Zone (option 9)
+      * ![image](https://user-images.githubusercontent.com/90063737/217150726-e3520738-42a8-46be-b0aa-827d0bac6e29.png)
+    * Run updates (option 6)
+      * ![image](https://user-images.githubusercontent.com/90063737/217150893-898e7ba3-6017-4f0f-b654-2a790aded530.png)
+* Installing VMWare Tools
+  * Right-click the VM on the left side of the ESXi Host menu. Select Guest OS > Install VMware Tools
+    * ![image](https://user-images.githubusercontent.com/90063737/217157572-50238135-d353-42e9-a707-cce1987d51fa.png)
+  * VMware allows you to install VMware Tools by mounting a virtual DVD drive with VMware Tools on it. Run _setup64.exe_
+    * ![image](https://user-images.githubusercontent.com/90063737/217158056-e112f0b2-c33a-4d9e-8bc0-cf79a8708461.png)
+  * Reboot
+* Running Sysprep script
+  * Open Powershell and navigate to where you want the sysprep script to be: `cd .\Documents`
+  * Get the script: `wget https://raw.githubusercontent.com/gmcyber/RangeControl/main/src/scripts/base-vms/windows/windows-prep.ps1 -Outfile ./windows-prep.ps1` 
+  * Unblock and trust the new file:
+    * `Unblock-File .\windows-prep.ps1`
+    * `Set-ExecutionPolicy RemoteSigned` (Select Y when prompted)
+  * Run the script: `.\windows-prep.ps1`
+* Create Base Snapshot
+  * Allow the VM to shutdown completely
+  * Create the base snapshot
+    * ![image](https://user-images.githubusercontent.com/90063737/217162450-8756a52a-1017-4070-bfc5-37552ee226fb.png)
+
+
+
