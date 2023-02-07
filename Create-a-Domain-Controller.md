@@ -52,6 +52,12 @@
 #### Configure Domain Controller
 * Turn on and log into the _deployer_. You will need to use Ctrl+Alt+Delete, but using your own keyboard will interface with the jump box OS. You need to send a virtual keystroke.
   * ![image](https://user-images.githubusercontent.com/90063737/217298040-6ae0c4ef-1a08-4408-8334-695129ef8931.png)
+* Configure network and hostname
+  * Put server on 480-WAN segment (Actions > Edit Settings > Network Adapter 1 > 480-WAN)
+  * Configure IP, and make the default gateway and DNS server both be the IP of the 480-fw box
+  * Give box a hostname of **_dc1_**
+    * 
+
 
 
 
