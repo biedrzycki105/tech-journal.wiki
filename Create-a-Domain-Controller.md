@@ -13,6 +13,7 @@
 * Login to ESXi Host
 
 ### Step-by-step
+#### Create Base Snapshot
 * Building the VM
   * Create a VM with the following specs:
     * 2 CPU
@@ -48,6 +49,11 @@
   * Allow the VM to shutdown completely
   * Create the base snapshot
     * ![image](https://user-images.githubusercontent.com/90063737/217162450-8756a52a-1017-4070-bfc5-37552ee226fb.png)
+#### Configure Domain Controller
+* Turn on and log into the _deployer_. You will need to use Ctrl+Alt+Delete, but using your own keyboard will interface with the jump box OS. You need to send a virtual keystroke.
+  * ![image](https://user-images.githubusercontent.com/90063737/217298040-6ae0c4ef-1a08-4408-8334-695129ef8931.png)
+
+
 
 
 
