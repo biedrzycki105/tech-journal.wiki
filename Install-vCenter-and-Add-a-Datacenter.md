@@ -15,4 +15,14 @@
 
 ### Step-by-Step
 * Mount the ISO file to the CD/ROM drive on the **xubuntu-wan** machine. Go to Actions > Edit Settings > Datastore ISO > datastore1-super27/ISOs/VMware-VCSA-all-8.0.0-20519528.iso
-* Log into **xubuntu-wan** and 
+* Log into **xubuntu-wan** and find the vCenter installer at **/media/xubuntu-wan/VMware VCSA/vcsa-ui-installer/lin64/installer-linux.desktop**
+* Follow the installation wizard and fill in the appropriate information:
+  * ![image](https://user-images.githubusercontent.com/90063737/217422273-52e4f8b5-2432-4850-a10d-407ff4a31547.png)
+  * ![image](https://user-images.githubusercontent.com/90063737/217423373-dcf2e391-556b-4cff-8b59-f61896e62b0f.png)
+  * ![image](https://user-images.githubusercontent.com/90063737/217423464-588495b0-e1fe-4172-8a1f-89b2d9ffdcf9.png)
+  * ![image](https://user-images.githubusercontent.com/90063737/217423656-e15a58fb-fc76-434f-9263-91ca93edc05c.png)
+  * ![image](https://user-images.githubusercontent.com/90063737/217424188-2d47df18-db1d-4847-adfc-7baa96e5132f.png)
+
+
+
+
