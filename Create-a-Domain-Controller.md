@@ -57,8 +57,11 @@
   * Configure IP, and make the default gateway and DNS server both be the IP of the 480-fw box
   * Give box a hostname of **_dc1_**
 
+
 #### Working Notes
-    * ![image](https://user-images.githubusercontent.com/90063737/217379208-5d042a2c-9b42-4e7d-89d1-7414e37f6b72.png)
+* ![image](https://user-images.githubusercontent.com/90063737/217379208-5d042a2c-9b42-4e7d-89d1-7414e37f6b72.png)
+* ![image](https://user-images.githubusercontent.com/90063737/217401340-b58ca13f-430e-4606-8bfb-3e7d905dca16.png)
+
 
 
 
