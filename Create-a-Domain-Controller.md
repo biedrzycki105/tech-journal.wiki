@@ -57,7 +57,7 @@
   * Configure IP, and make the default gateway and DNS server both be the IP of the 480-fw box
   * Give box a hostname of **_dc1_**
 * Install ADDS and create a domain
-  * `Add-WindowsFeature AD-Domain-Services`
+  * `Add-WindowsFeature AD-Domain-Services -IncludeManagementTools`
   * `Install-ADDSForest -DomainName erik.local -InstallDNS`
 * Making A Records
   * `Add-DnsServerResourceRecordA -Name "xubuntu-wan" -ZoneName "erik.local" -AllowUpdateAny -IPv4Address "10.0.17.100"`
@@ -73,6 +73,15 @@
 * Enable Remote Desktop and allow it through the firewall
   * `Set-ItemProperty -Path 'HKLM:\System\CurrentControlSet\Control\Terminal Server' -name "fDenyTSConnections" -value 0`
   * `Enable-NetFirewallRule -DisplayGroup "Remote Desktop"`
+* Install DHCP  
+  * `Install-WindowsFeature DHCP -IncludeManagementTools`
+  * `Add-DHCPServerv4Scope -Name “480” -StartRange 10.0.17.101 -EndRange 10.0.17.150 -SubnetMask 255.255.255.0 -State Active`
+  * `Set-DHCPServerv4OptionValue -ScopeID 10.0.17.0 -DnsDomain erik.local -DnsServer 10.0.17.4 -Router 10.0.17.2`
+  * `Add-DhcpServerInDC -DnsName erik.local -IpAddress 10.0.17.4`
+  * `Restart-service dhcpserver`
+* Create Domain Admin   
+  * `New-ADUser -Name erik.biedrzycki-adm -AccountPassword **_password_** -Passwordneverexpires $true -Enabled $true`
+  * `Add-ADGroupMember -Identity "Domain Admins" -Members erik.biedrzycki-adm`
 
 
 
