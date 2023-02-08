@@ -80,7 +80,7 @@
   * `Add-DhcpServerInDC -DnsName erik.local -IpAddress 10.0.17.4`
   * `Restart-service dhcpserver`
 * Create Domain Admin   
-  * `New-ADUser -Name erik.biedrzycki-adm -AccountPassword **_password_** -Passwordneverexpires $true -Enabled $true`
+  * `New-ADUser -Name erik.biedrzycki-adm -AccountPassword <password> -Passwordneverexpires $true -Enabled $true`
   * `Add-ADGroupMember -Identity "Domain Admins" -Members erik.biedrzycki-adm`
 
 
