@@ -27,9 +27,12 @@
     * ![image](https://user-images.githubusercontent.com/90063737/217429128-2ea01322-f669-4262-ae5b-a8283934aed4.png)
     * ![image](https://user-images.githubusercontent.com/90063737/217430345-a8d161db-5b14-40a8-a7be-3c90866897dc.png)
 * Confirm the information on the final screen and make sure all the network information matches
-* Log into vCenter by going to `http://vcenter._name_.local` and using your `administrator@vsphere.local` credentials
+* Log into vCenter by going to `http://vcenter.erik.local` and using your `administrator@vsphere.local` credentials
 * Right-click your vCenter box on the left side of the screen and add a new datacenter. Datacenters hold ESXi hosts, and we will add our ESXi host to our first datacenter.
   * ![image](https://user-images.githubusercontent.com/90063737/217433716-b792249c-adcc-4c6b-bdd5-879f183a6efd.png)
+* Right-click the new datacenter and add the host. Enter the information so that it your screen looks like this:
+  * ![image](https://user-images.githubusercontent.com/90063737/217434218-f9444fe7-9119-4e90-bc9f-fab8023071b9.png)
+
 
 
 
