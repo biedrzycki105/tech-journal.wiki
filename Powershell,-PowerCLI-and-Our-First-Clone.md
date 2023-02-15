@@ -1,4 +1,4 @@
-## Install vCenter and Add a Datacenter
+## Powershell, PowerCLI and Our First Clone
 
 ### Setup
 * SuperMicro Server
