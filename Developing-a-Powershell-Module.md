@@ -26,12 +26,24 @@
   * Pull git repository `git pull <URL>`
   * Make the following folder structure: 
     * `<location-of-repo>/480-DevOps/modules/480-utils`
+* Install VSCode
+  * `sudo snap install code --classic`
 * Create a new module in Powershell
   ``` 
   pwsh
   New-ModuleManifest -Path .\480-utils.psd1 -Author 'biedrzycki105' -RootModule '480-utils.psm1' -Description 'vSphere Automation Module for 480-DevOps'
+  touch 480-utils.psm1
   ```
-
+  * ![image](https://user-images.githubusercontent.com/90063737/219078613-51794d03-0be9-419b-a81c-cc688ba15a5d.png)
+* Configure the module to be automatically loaded when starting VSCode
+  * In the VSCode terminal:
+    ```
+    pwsh
+    code $profile
+    ``` 
+  * Edit the Microsoft.PowerShell_profile.ps1 file to say this and save it:
+    * `$env:PSModulePath = $envPSModulePath + ':/home/<user>/<path-to-modules-directory>'`
+* 
 
 
 
