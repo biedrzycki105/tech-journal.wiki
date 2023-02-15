@@ -24,4 +24,4 @@
   * `wget http://192.168.3.120:8000/ubuntu-22.04.1-live-server-amd64.iso`
 * Manually build a base VM with the Ubuntu Server ISO. Sysprep the box using Devin's script. Power the box down and take a snapshot called `base`
   * [Create Ubuntu Server Base](https://greenmountaincyber.com/docs/topics/vmware/base-vms/ubuntu-server)
-* By modifying the CloneFromProd.ps1 script, I made a new script for cloning from a base VM
+* By modifying the CloneFromProd.ps1 script, I made a new script for cloning from a base VM: [CloneFromBase.ps1](https://github.com/biedrzycki105/tech-journal/blob/aac9b9b360aeb27058fadee8221f9a6753e1f679/CloneFromBase.ps1)
