@@ -21,8 +21,8 @@
 * Login to ESXi Host
 
 ### Step-by-step
-* Using git
-  * Install git and clone 
-    * `sudo apt install git`
-  * 
+* Get set up with using git
+  * [Getting Started with Git](https://docs.github.com/en/get-started/getting-started-with-git/about-remote-repositories#cloning-with-https-urls)
+
+
 
