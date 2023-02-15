@@ -1,4 +1,4 @@
-## Install vCenter and Add a Datacenter
+## Integrating AD with vCenter
 
 ### Setup
 * SuperMicro Server
