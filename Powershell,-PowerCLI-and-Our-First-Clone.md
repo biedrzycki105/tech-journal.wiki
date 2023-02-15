@@ -41,4 +41,4 @@
     Set-PowerCLIConfiguration -Scope User -ParticipateInCEIP $false
     ```
 
-* Write a Powershell script to make a linked clone of your domain controller, or use mine called [cloner.ps1](https://github.com/biedrzycki105/tech-journal/blob/a970b9e9f1ba76168f23eba1183753a2b3d4cce4/cloner.ps1)
+* Write a Powershell script to make a linked clone of your domain controller, or use mine called [CloneFromProd.ps1]
