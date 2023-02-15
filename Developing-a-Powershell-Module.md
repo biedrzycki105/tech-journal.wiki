@@ -22,7 +22,17 @@
 
 ### Step-by-step
 * Get set up with using git
-  * [Getting Started with Git](https://docs.github.com/en/get-started/getting-started-with-git/about-remote-repositories#cloning-with-https-urls)
+  * [Getting Started with Git](https://docs.github.com/en/get-started/getting-started-with-git)
+  * Pull git repository `git pull <URL>`
+  * Make the following folder structure: 
+    * `<location-of-repo>/480-DevOps/modules/480-utils`
+* Create a new module in Powershell
+  ``` 
+  pwsh
+  New-ModuleManifest -Path .\480-utils.psd1 -Author 'biedrzycki105' -RootModule '480-utils.psm1' -Description 'vSphere Automation Module for 480-DevOps'
+  ```
+
+
 
 
 
