@@ -20,3 +20,5 @@
 * Login to ESXi Host
 
 ### Step-by-step
+* SSH into ESXi Host and wget the Ubuntu Server ISO. Make sure to run the command from `/vmfs/volumes/<datastore>/ISOs`
+  * `wget http://192.168.3.120:8000/ubuntu-22.04.1-live-server-amd64.iso`
