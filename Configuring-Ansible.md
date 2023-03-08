@@ -21,3 +21,7 @@
 * Login to ESXi Host
 
 ### Step-by-step
+* Install SSH and Paramiko
+* Install Ansible
+* Generate key pair and copy public keys to all target machines
+* 
