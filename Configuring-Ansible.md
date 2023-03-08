@@ -19,3 +19,5 @@
   * VM Cloning script written
   * 480-Utils Powershell Module
 * Login to ESXi Host
+
+### Step-by-step
