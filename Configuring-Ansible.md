@@ -5,11 +5,10 @@
   * 64GB RAM
   * 500GB Storage
   * ESXi Installed
-* ESXi Host Configuration
+* VM Configuration
   * ISO directory created with ISOs present
   * [[480-FW]] configured
   * [[Xubuntu]] box created
-  * Windows Server ISO in ISOs folder
   * Configure Domain Controller w/ ADDS, DNS, DHCP
   * vCenter installed
   * CA Configured
@@ -18,4 +17,5 @@
   * ADDS SSO configured on vCenter
   * Install Ansible, Powershell, PowerCLI on Xubuntu-WAN
   * VM Cloning script written
+  * 480-Utils Powershell Module
 * Login to ESXi Host
