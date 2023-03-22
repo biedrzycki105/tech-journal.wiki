@@ -20,3 +20,4 @@
 * Login to ESXi Host
 
 ### Step-by-step
+* Create a RockyOS base VM. Refer to 
