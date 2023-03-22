@@ -20,4 +20,9 @@
 * Login to ESXi Host
 
 ### Step-by-step
-* Create a RockyOS base VM. Refer to 
+* Create a RockyOS base VM. Refer to previous milestones if needed. 
+  * Go to Devin's web page with all the ISOs, SSH into ESXi host, wget the ISO into the proper directory in the datastore. 
+  * Prep the box however you need. Remove MAC address and other machine-specific info. Make base snapshot
+  * ![image](https://user-images.githubusercontent.com/90063737/226922021-db312af4-5351-45a1-9957-b1213efb1878.png)
+
+
