@@ -32,6 +32,8 @@
     * `set nat source rule 10 source address 10.0.5.0/24`
     * `set nat source rule 10 translation address masquerade`
   * Set up DHCP
-    * 
+    * ```
+
+      ```
 
 
