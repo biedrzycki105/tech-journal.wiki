@@ -25,7 +25,7 @@
   * Prep the box however you need. Remove MAC address and other machine-specific info. Make base snapshot
   * I used Devin's rhel-sealer.sh script
   * ![image](https://user-images.githubusercontent.com/90063737/226922021-db312af4-5351-45a1-9957-b1213efb1878.png)
-* Configure vyos firewall
+* Configure blue1 vyos firewall
   * Static Route
     * `set protocols static route 0.0.0.0/0 next-hop 10.0.17.2`
   * Set up NAT
