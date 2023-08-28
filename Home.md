@@ -4,6 +4,7 @@
 * [[NET-150]]
 * [[SYS-255]]
 * [[SYS-265]]
+* [[SEC-350]]
 * [[SYS-480]]
 
 ## Reading Journal
