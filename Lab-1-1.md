@@ -22,4 +22,12 @@
       ^Z
       copy run start
       ```
+* Change the IP of the laptop and the server 
+  |Machine|IP|Mask|
+  |---|---|---|
+  |Laptop|192.168.3.100|/24|
+  |Server|192.168.1.100|/24|
+* Ping the server from the laptop
+  * Click the closed envelope icon on the top of the screen. Then click the laptop. Then click the server. The below output shows a successful ping.
+  * ![image](https://github.com/biedrzycki105/tech-journal/assets/90063737/79402999-eafd-4ad1-b5b9-56b089593bf9)
 
