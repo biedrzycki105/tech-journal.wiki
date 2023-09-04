@@ -53,6 +53,8 @@ In this lab, I will be configuring the following machines with proper hostnames,
       ```
 ### web01
   * Add user, set password, add to sudo (wheel) group
+    * `useradd -G wheel -m <username>`
+    * `passwd <username>`
   * Set hostname
     * `echo <hostname> > /etc/hostname`
   * Set IP configuration (static) including Gateway and DNS
@@ -61,6 +63,8 @@ In this lab, I will be configuring the following machines with proper hostnames,
   * Configure as rsyslog client
 ### log01
   * Add user, set password, add to sudo (wheel) group
+    * `useradd -G wheel -m <username>`
+    * `passwd <username>`
   * Set hostname
     * `echo <hostname> > /etc/hostname`
   * Set IP configuration (static) including Gateway and DNS
