@@ -75,11 +75,20 @@ In this lab, I will be configuring the following machines with proper hostnames,
 ### Deliverable 1
 * ![image](https://github.com/biedrzycki105/tech-journal/assets/90063737/17b3c0b3-a9ed-4f59-ab74-6888f1ef9aef)
 ### Deliverable 2
+* ![image](https://github.com/biedrzycki105/tech-journal/assets/90063737/e7fa120d-d0ae-41ab-8bd4-ce0086f72fe4)
 ### Deliverable 3
+* ![image](https://github.com/biedrzycki105/tech-journal/assets/90063737/c911f982-8c6d-43ba-9fd7-3e9726539740)
 ### Deliverable 4
+* ![image](https://github.com/biedrzycki105/tech-journal/assets/90063737/8b0372d6-54ac-420f-9c90-b9c6814ee61e)
 ### Deliverable 5
+* ![image](https://github.com/biedrzycki105/tech-journal/assets/90063737/21649a80-48f2-4de5-8c8d-7f2019c27726)
 ### Deliverable 6
+* ![image](https://github.com/biedrzycki105/tech-journal/assets/90063737/9d485a30-1f80-4334-a2ec-e2f60ab3eb17)
 ### Deliverable 7
+* ![image](https://github.com/biedrzycki105/tech-journal/assets/90063737/591c0589-5874-4e70-8bb5-a86f32a2f75b)
 ### Deliverable 8
+* ![image](https://github.com/biedrzycki105/tech-journal/assets/90063737/23587b71-ca14-430a-b702-aa0d0b09f900)
 ### Deliverable 9
+* [[VyOS]]
 ### Deliverable 10
+* [[rsyslog]]
