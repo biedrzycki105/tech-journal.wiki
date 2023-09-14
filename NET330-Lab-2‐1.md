@@ -45,7 +45,8 @@
     * Configure FastEthernet 0/1 and 0/2 as trunk ports for the appropriate vlans
       ```
       conf t
-      int fa0/1
+      int ran fa0/1-2
+      switchport trunk encap dot1q
       switchport mode trunk
       switchport trunk allowed vlan add <vlan-number>
       ```
@@ -55,6 +56,8 @@
 * Connect Edge Switches to Core
   * Create Cross-over cable connection between edge switch and core switch trunk ports
   * Verification: You should now be able to ping between two systems on the same VLAN on different switches
+    * ![image](https://github.com/biedrzycki105/tech-journal/assets/90063737/d9862383-89d0-41a9-a82c-ac374899a0a4)
+
 * Enable Routing
   * The Core Switches are multi-layer and can route
   * We will use the EAST-Core Switch as the Router
