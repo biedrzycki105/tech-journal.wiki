@@ -65,8 +65,11 @@
   * Assign the router addresses from the table in step 1 to:
     * VLANs 100,110,130, 140 to East-Core
   * Verification: You should now be able to ping between two systems on different VLANs in EAST 
+    * ![image](https://github.com/biedrzycki105/tech-journal/assets/90063737/c83ad719-e069-4d69-9d81-bbd2d94abc74)
 
 * Configure East-West Trunk
   * Configure Gigabit Ethernet 0/1 on both East and West core switches as trunk ports for defined vlans
   * Copper "cross-over" connector to connect those trunk ports
   * Verification: You should be able to ping between all devices!
+    * ![image](https://github.com/biedrzycki105/tech-journal/assets/90063737/8be16f16-30ad-41ea-97c9-c640f7554dd5)
+ 
