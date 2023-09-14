@@ -47,7 +47,7 @@
       conf t
       int fa0/1
       switchport mode trunk
-      switchport trunk allowed vlan <vlan-number>
+      switchport trunk allowed vlan add <vlan-number>
       ```
   * Configure trunk ports for Edge switches
     * Configure FastEthernet 0/1 as trunk port for the appropriate vlans
