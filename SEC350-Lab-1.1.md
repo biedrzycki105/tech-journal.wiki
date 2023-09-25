@@ -59,8 +59,13 @@ In this lab, I will be configuring the following machines with proper hostnames,
     * `echo <hostname> > /etc/hostname`
   * Set IP configuration (static) including Gateway and DNS
   * Set firewall rules
+    * ```
+      sudo firewall-cmd --allow-port 80/tcp --permanent
+      sudo firewall-cmd --allow-port 443/tcp --permanent
+      ```
   * Configure as a web server
-  * Configure as rsyslog client
+    * `sudo apt install httpd`
+  * Configure as rsyslog client 
 ### log01
   * Add user, set password, add to sudo (wheel) group
     * `useradd -G wheel -m <username>`
