@@ -58,6 +58,7 @@ In this lab, I will be configuring the following machines with proper hostnames,
   * Set hostname
     * `echo <hostname> > /etc/hostname`
   * Set IP configuration (static) including Gateway and DNS
+    * `nmtui`
   * Set firewall rules
     * ```
       sudo firewall-cmd --allow-port 80/tcp --permanent
@@ -65,7 +66,12 @@ In this lab, I will be configuring the following machines with proper hostnames,
       ```
   * Configure as a web server
     * `sudo apt install httpd`
-  * Configure as rsyslog client 
+  * Configure as rsyslog client
+    * Create the `/etc/rsyslog.d/sec350.conf` file and add the proper information.
+      * ![image](https://github.com/biedrzycki105/tech-journal/assets/90063737/4c157544-d11f-49af-8404-6e257f11edeb)
+    * Restart rsyslog service
+      * `sudo systemctl restart rsyslog`
+
 ### log01
   * Add user, set password, add to sudo (wheel) group
     * `useradd -G wheel -m <username>`
@@ -73,8 +79,16 @@ In this lab, I will be configuring the following machines with proper hostnames,
   * Set hostname
     * `echo <hostname> > /etc/hostname`
   * Set IP configuration (static) including Gateway and DNS
+    * `nmtui`
   * Set firewall rules
+    * ```
+      sudo firewall-cmd --allow-port 514/tcp --permanent
+      sudo firewall-cmd --allow-port 514/udp --permanent
+      ```
   * Configure as rsyslog server
+    * Edit the `/etc/rsyslog.conf` file and uncomment the following lines
+      * ![image](https://github.com/biedrzycki105/tech-journal/assets/90063737/0375a514-cdeb-4ce5-b0e8-9603f3be7bfb)
+
 
 ## Deliverables
 ### Deliverable 1
