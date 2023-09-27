@@ -64,6 +64,7 @@
   * Enable routing on the the East-Core Switch
   * Assign the router addresses from the table in step 1 to:
     * VLANs 100,110,130, 140 to East-Core
+    * `ip addr <ip-address x.x.x.x> <mask x.x.x.x>`
   * Verification: You should now be able to ping between two systems on different VLANs in EAST 
     * ![image](https://github.com/biedrzycki105/tech-journal/assets/90063737/c83ad719-e069-4d69-9d81-bbd2d94abc74)
 
