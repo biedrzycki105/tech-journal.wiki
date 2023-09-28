@@ -31,18 +31,20 @@ Backbone (future) | 50 | 192.168.50.0/24 |  
 ## Step-by-step
 * Configure the MLS (MultiLayer Switch)
   * Set hostname to proper name
-    * `hostname <hostname>`
+    * `hostname West-MLS`
   * Needs layer 3
     * `ip routing`
   * Define appropriate VLANs
     * ```
-      vlan <vlan-id>
-      name <vlan-name>
+      vlan 100
+      name WestClinic
+      vlan 110
+      name WestAdmin
       ```
   * Create appropriate VLAN interfaces to act as the default gateway for the Distribution Area VLANs
     * ```
-      int vlan <vlan-id>
-      ip addr <ip-address x.x.x.x> <mask x.x.x.x>
+      int vlan 100
+      ip addr 192.168.10.1 255.255.255.0
       ```
   * Configure 802.1q Encapsulation
     * ```
