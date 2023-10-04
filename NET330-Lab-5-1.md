@@ -16,14 +16,56 @@ Counseling | 10.112.7.0 | 150 | /24 | 107 | 10.112.7.1 | 10.112.7.254 | 10.112.7
   * Enable Routing
   * Add VLANs to Router
   * Add IP addresses to VLAN interfaces
+    ```
+    en
+    conf t
+    ip routing
+    vlan 100
+    name Clinic
+    int vlan 100
+    ip addr 10.112.0.1 255.255.254.0
+    ^C
+    show int vlan 100
+    copy run start
+    ```
+    * Repeat for lines 4 through 7 for each VLAN 
   * Configure trunk ports to connect to core switches
+    ```
+    int ran fa0/1-3
+    switchport trunk encap dot1q
+    switchport mode trunk
+    switchport trunk allowed vlan add 100
+    switchport trunk allowed vlan add 102
+    switchport trunk allowed vlan add 104
+    switchport trunk allowed vlan add 107
+    ```
+
 * Configure North-Core Switch (can copy to South Later)
   * Add VLANS
+    ```
+    en
+    conf t
+    vlan 100
+    name Clinic
+    ```
+    * Repeat for all VLANs
   * Configure trunk ports to connect router and edge switch
+    ```
+    int ran fa0/1-2
+    switchport mode trunk
+    switchport trunk allowed vlan add 100
+    switchport trunk allowed vlan add 102
+    switchport trunk allowed vlan add 104
+    switchport trunk allowed vlan add 107
+    ```
 * Configure North Wing Edge Switch (can copy to South later)
   * Assign 6 ports to Clinic
   * Assign 4 ports to Visitor
   * Assign 6 ports to Office
+    ```
+    int ran fa0/2-7
+    switchport access vlan 100
+    ```
   * Configure trunk port to connect core switch
 * Configure Data-Center-Core switch
   * Only uses VLAN 1 (so minimal config required)
@@ -35,12 +77,14 @@ Counseling | 10.112.7.0 | 150 | /24 | 107 | 10.112.7.1 | 10.112.7.254 | 10.112.7
   * Connect server to Data Center Core switch
   * To get DHCP working - don't forget "Helper"
   * SUBMISSION: Screenshot of a PC with proper DHCP address (config page in PT)
+    * ![image](https://github.com/biedrzycki105/tech-journal/assets/90063737/6c8bc293-6754-41db-82de-c7e1fe0b2257)
   * SUBMISSION Screenshot of PC's on different subnets pinging one another
 
 * Configure clients in North Wing Edge
   * You should now have DHCP working so it should be easy
   * Make sure connecting to the correct ports for the VLAN
   * SCREENSHOT: North PC pinging South PC
+    * ![image](https://github.com/biedrzycki105/tech-journal/assets/90063737/fde0105a-6396-4f12-aaca-b9851782b340)
 
 * Configure DNS
   * Assign appropriate IP address to the DNS server
@@ -52,10 +96,10 @@ Counseling | 10.112.7.0 | 150 | /24 | 107 | 10.112.7.1 | 10.112.7.254 | 10.112.7
   * Update DHCP server to assign DNS server to clients
   * Verify that clients can resolve server IP's
   * SUBMIT: Screenshot of successful DNS resolution
+    * ![image](https://github.com/biedrzycki105/tech-journal/assets/90063737/b97befbd-0504-4fa1-beb6-bfddfa75f813)
 
 * Bonus Activities
   * Finish South Wing
   * Configuring Counseling Center Edge Switch and clients
   * Add additional servers to data center (web...) and configure DNS records
   * Submit screenshots of any additional configuration
-## Deliverables
