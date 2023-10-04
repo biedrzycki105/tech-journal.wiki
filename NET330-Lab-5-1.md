@@ -79,6 +79,7 @@ Counseling | 10.112.7.0 | 150 | /24 | 107 | 10.112.7.1 | 10.112.7.254 | 10.112.7
   * SUBMISSION: Screenshot of a PC with proper DHCP address (config page in PT)
     * ![image](https://github.com/biedrzycki105/tech-journal/assets/90063737/6c8bc293-6754-41db-82de-c7e1fe0b2257)
   * SUBMISSION Screenshot of PC's on different subnets pinging one another
+    * ![image](https://github.com/biedrzycki105/tech-journal/assets/90063737/e5f9ba3e-7174-4f08-8dd0-cba0dd5830d8)
 
 * Configure clients in North Wing Edge
   * You should now have DHCP working so it should be easy
