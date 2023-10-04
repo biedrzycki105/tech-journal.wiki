@@ -11,6 +11,10 @@ Office | 10.112.4.0 | 300 | /23 | 104 | 10.112.4.1 | 10.112.5.254 | 10.112.4.1 |
 Default | 10.112.6.0 | 150 | /24 | 1 | 10.112.6.1 | 10.112.6.254 | 10.112.6.1 | 10.112.6.50 | 10.112.6.200 |
 Counseling | 10.112.7.0 | 150 | /24 | 107 | 10.112.7.1 | 10.112.7.254 | 10.112.7.1 | 10.112.7.50 | 10.112.7.200 |
 
+### Network Topology
+![image](https://github.com/biedrzycki105/tech-journal/assets/90063737/14447377-29db-40b2-9b4c-ad7d9672a6de)
+
+
 ## Step-by-step
 * Configure Hospital Router
   * Enable Routing
