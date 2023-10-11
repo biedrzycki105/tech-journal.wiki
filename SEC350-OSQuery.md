@@ -1,4 +1,6 @@
 # Summary
+### What is OSQuery
+OSQuery essentially treats an operating system like it is a database of information. It uses SQL commands to allow users to query for information regarding their machine, such as OS version, information on disks installed on the system, file existence and locations, etc. OSQuery comes in handy when using it in conjunction with a SIEM like Wazuh. This project demonstrates using OSQuery and Wazuh together to make a rule that 
 * Sources
   * https://documentation.wazuh.com/4.3/user-manual/capabilities/osquery.html
   * https://documentation.wazuh.com/4.3/user-manual/user-administration/password-management.html
