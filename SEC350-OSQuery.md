@@ -24,5 +24,5 @@
   * Use the default conf file provided by osquery
   * Enable and start osquery
   * In Wazuh, allow osquery integration
-  * Automate osquery configuration for future agents
+  * Automate osquery configuration for future agents by adding the wodle tag to the agent-config.xml file for the 'linux' group
     * ![image](https://github.com/biedrzycki105/tech-journal/assets/90063737/4839572a-401a-4220-93cf-66e5e22a9ac5)
