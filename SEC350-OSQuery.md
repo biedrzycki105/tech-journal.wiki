@@ -1,5 +1,7 @@
 # Summary
-
+* Sources
+  * https://documentation.wazuh.com/4.3/user-manual/capabilities/osquery.html
+  * https://documentation.wazuh.com/4.3/user-manual/user-administration/password-management.html
 # Demonstrations
 ## OS Query Client
 ## End to End use case
@@ -19,3 +21,8 @@
       ```
   * Install OSQuery from the repo
     * `sudo yum install osquery`
+  * Use the default conf file provided by osquery
+  * Enable and start osquery
+  * In Wazuh, allow osquery integration
+  * Automate osquery configuration for future agents
+    * ![image](https://github.com/biedrzycki105/tech-journal/assets/90063737/4839572a-401a-4220-93cf-66e5e22a9ac5)
