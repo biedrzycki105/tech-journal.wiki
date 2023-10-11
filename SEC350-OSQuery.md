@@ -22,7 +22,13 @@
   * Install OSQuery from the repo
     * `sudo yum install osquery`
   * Use the default conf file provided by osquery
+    * `sudo cp /opt/osquery/share/osquery/osquery.example.conf /etc/osquery/osquery.conf`
   * Enable and start osquery
-  * In Wazuh, allow osquery integration
+    * ```
+      sudo systemctl enable osqueryd
+      sudo systemctl start osqueryd
+      ```
+  * In Wazuh, allow osquery integration in Settings
+    * ![image](https://github.com/biedrzycki105/tech-journal/assets/90063737/e6081e2a-7b36-43e4-9137-7bb8948e4645)
   * Automate osquery configuration for future agents by adding the wodle tag to the agent.conf file for the 'linux' group
     * ![image](https://github.com/biedrzycki105/tech-journal/assets/90063737/4839572a-401a-4220-93cf-66e5e22a9ac5)
