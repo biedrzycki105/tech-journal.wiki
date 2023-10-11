@@ -9,7 +9,8 @@ OSQuery essentially treats an operating system like it is a database of informat
 ## End to End use case
 
 # Conclusion
-
+### Pros
+### Cons
 # Build Documentation
 * Prepare Rocky VM (web01)
   * Install Osquery
