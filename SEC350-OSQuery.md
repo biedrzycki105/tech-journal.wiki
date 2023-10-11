@@ -13,7 +13,10 @@
   * Install Osquery
     * Install yum-utils 
     * Obtain the GPG key and place it in the proper directory
-      * `sudo curl -L https://pkg.osquery.io/rpm/GPG | tee /etc/pki/rpm-gpg/RPM-GPG-KEY-osquery`
+      * ```
+        sudo curl -LO https://pkg.osquery.io/rpm/GPG 
+        mv ./GPG /etc/pki/rpm-gpg/RPM-GPG-KEY-osquery
+        ```
     * Add and enable the Osquery Repo
       * ```
         sudo yum-config-manager --add-repo https://pkg.osquery.io/rpm/osquery-s3-rpm.repo
