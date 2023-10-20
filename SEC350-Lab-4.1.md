@@ -68,7 +68,7 @@ DMZ-to-LAN
 * Step 7: Allowing established wazuh traffic back
   * Try finding LAN-to-DMZ traffic that has been dropped that has a SPT=1514,1515. This is a tcp connection, so we need to allow established back through the related firewall (LAN-to-DMZ)
 * Step 8: Configure LAN-TO-WAN Firewall
-  * We are receiving complaints from our Burlington-based employees because they cannot surf the internet or listen to Spotify. It is also likely that CRD is no longer working. We need to allow clients to initiate any connections to the WAN. This one requirement can be the [Achilles Heel](https://en.wikipedia.org/wiki/Achilles%27_heel) of network security. Clients in this zone typically need to initiate connections in a very permissive manner to do their jobs. We may need to look at supplementary host based controls and restrictive web proxies later.
+  * We are receiving complaints from our Burlington-based employees because they cannot surf the internet or listen to Spotify. It is also likely that CRD is no longer working. We need to allow clients to initiate any connections to the WAN. This one requirement can be the Achilles Heel of network security. Clients in this zone typically need to initiate connections in a very permissive manner to do their jobs. We may need to look at supplementary host based controls and restrictive web proxies later.
   * Create a default LAN to WAN firewall and associate it with the appropriate zone policy. This firewall will have only one rule allowing LAN clients to initiate WAN connections.
 * Step 9: Configure WAN-TO-LAN Firewall
   * Create the WAN-TO-LAN firewall, link it to the appropriate zones and allow established connections back from WAN to LAN
