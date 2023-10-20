@@ -59,19 +59,19 @@
 * Step 3: Allowing established connections back out again.
   * The following screenshot shows an updated DMZ-to-WAN firewall rule that will allow connections that were let in the door, back out again.
   * We will reserve rule 1 for two conditions. The first is to allow established connections back out again, the second would be to have an open rule where all connections are allowed. Typically this would be the only rule in such a firewall.
+    ```
+    set firewall name DMZ-to-WAN rule 1 action accept
+    set firewall name DMZ-to-WAN rule 1 state established enable
+    ```
 * Step 4: DMZ and LAN Traffic Firewalls
   * We are going to continue our firewalling by creating default firewalls for LAN and DMZ and link them to zone policies.
-  * Whenever you set something you should commit it.  If you want that setting to survive a reboot, you better save it too.￼
+  * Whenever you set something you should commit it. If you want that setting to survive a reboot, you better save it too.
 * Step 5: Wassup with Wazuh?
-Right now we have firewalls whose only rules are to drop everything (except port 80 to web01 from the WAN).  We are now going to use debugging techniques shown earlier to find out why our wazuh traffic doesn’t work between DMZ and LAN (actually MGMT, but fw01 does not know about the MGMT network, just the LAN).
-
-The Wazuh server expects clients to connect to it via tcp/1514 and tcp/1515, this is a good connection to start with.  We will examine or logs to see if there are any drop messages for these ports.
+  * Right now we have firewalls whose only rules are to drop everything (except port 80 to web01 from the WAN). We are now going to use debugging techniques shown earlier to find out why our wazuh traffic doesn’t work between DMZ and LAN (actually MGMT, but fw01 does not know about the MGMT network, just the LAN).
+  * The Wazuh server expects clients to connect to it via tcp/1514 and tcp/1515, this is a good connection to start with. We will examine or logs to see if there are any drop messages for these ports.
 DMZ-to-LAN
-
 * Step 6: Allow Wazuh agent communications
   * The following firewall rule allows 1514,1515 TCP through the DMZ-to-LAN firewall.
-
-
 * Step 7: Allowing established wazuh traffic back
   * Try finding LAN-to-DMZ traffic that has been dropped that has a SPT=1514,1515. This is a tcp connection, so we need to allow established back through the related firewall (LAN-to-DMZ)
 * Step 8: Configure LAN-TO-WAN Firewall
