@@ -49,6 +49,13 @@
   * The rule is DMZ-to-WAN or outbound traffic from the DMZ back to rw01
     * The source ip is web01
     * The source port is port 80/tcp (the web server response to the wget from rw01)
+      ```
+      set firewall name WAN-to-DMZ rule 10 action accept
+      set firewall name WAN-to-DMZ rule 10 description "Allow HTTP from WAN to DMZ"
+      set firewall name WAN-to-DMZ rule 10 destination address 172.16.50.3
+      set firewall name WAN-to-DMZ rule 10 destination port 80
+      set firewall name WAN-to-DMZ rule 10 protocol tcp
+      ```
 * Step 3: Allowing established connections back out again.
   * The following screenshot shows an updated DMZ-to-WAN firewall rule that will allow connections that were let in the door, back out again.
   * We will reserve rule 1 for two conditions. The first is to allow established connections back out again, the second would be to have an open rule where all connections are allowed. Typically this would be the only rule in such a firewall.
