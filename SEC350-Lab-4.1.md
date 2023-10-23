@@ -66,6 +66,21 @@
 * Step 4: DMZ and LAN Traffic Firewalls
   * We are going to continue our firewalling by creating default firewalls for LAN and DMZ and link them to zone policies.
   * Whenever you set something you should commit it. If you want that setting to survive a reboot, you better save it too.
+  * Firewalls
+    ```
+    set firewall name LAN-to-DMZ default-action drop
+    set firewall name LAN-to-DMZ enable-default-log
+    set firewall name DMZ-to-LAN default-action drop
+    set firewall name DMZ-to-LAN enable-default-log
+    ```
+  * Zones
+    ```
+    set zone-policy zone DMZ from LAN firewall name LAN-to-DMZ
+    set zone-policy zone DMZ from WAN firewall name WAN-to-DMZ
+    set zone-policy zone DMZ interface eth1
+    set zone-policy zone LAN from DMZ firewall name DMZ-to-LAN
+    set zone-policy zone LAN interface eth2
+    ```
 * Step 5: Wassup with Wazuh?
   * Right now we have firewalls whose only rules are to drop everything (except port 80 to web01 from the WAN). We are now going to use debugging techniques shown earlier to find out why our wazuh traffic doesn’t work between DMZ and LAN (actually MGMT, but fw01 does not know about the MGMT network, just the LAN).
   * The Wazuh server expects clients to connect to it via tcp/1514 and tcp/1515, this is a good connection to start with. We will examine or logs to see if there are any drop messages for these ports.
