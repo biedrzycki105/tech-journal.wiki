@@ -131,12 +131,14 @@ DMZ-to-LAN
     * ping outside will fail because you didn't explicitly allow MGMT to go anywhere but LAN and DMZ.
 
 ## Deliverables
-* Deliverable 1
+### Deliverable 1
   * ![image](https://github.com/biedrzycki105/tech-journal/assets/90063737/91065dbe-9df3-4f9b-9d26-a0f857c5c526)
-* Deliverable 2
+### Deliverable 2
   * ![image](https://github.com/biedrzycki105/tech-journal/assets/90063737/b082b8c7-4798-4259-9352-7b3c1ff505c0)
-* Deliverable 3:  Provide a screenshot similar to the one above of /var/log/messages on fw01 that shows a drop message like the one below, make sure you select the message that indicated PROTO=TCP and DPT=1514 or 1515
-* Deliverable 4.  Provide a screenshot of your new LAN-to-DMZ rule 1 that allows established connections back through the LAN-to-DMZ firewall.
+### Deliverable 3
+  * ![image](https://github.com/biedrzycki105/tech-journal/assets/90063737/2d1909bf-274e-41e7-ad00-51f97c43d94f)
+### Deliverable 4
+  * ![image](https://github.com/biedrzycki105/tech-journal/assets/90063737/f89d8ecd-6651-4853-99f0-8e626085e567)
 * Deliverable 5:  Submit a screenshot showing a LAN-TO-WAN browsing session between wks01 and champlain.edu
 * Deliverable 6:  Screenshot showing web session between wks01 and web01.
 * Deliverable 7.  ssh into web01 from using the username testwazuhafterfirewall.  Attempt this until the session is closed by web01. Provide a screenshot similar to the one below that shows a related security event in wazuh, after fw1 was configured.
