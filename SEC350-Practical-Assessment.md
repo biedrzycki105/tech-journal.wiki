@@ -4,6 +4,7 @@
 ### Deliverable 2
 ![image](https://github.com/biedrzycki105/tech-journal/assets/90063737/a87f9c3b-15d9-4508-9692-40c2d5d1ba77)
 ### Deliverable 3
+![image](https://github.com/biedrzycki105/tech-journal/assets/90063737/86f05d36-fbf8-4142-8db8-b52be667d88d)
 ### Deliverable 4
 ![image](https://github.com/biedrzycki105/tech-journal/assets/90063737/0071c865-e96e-4dc3-bcfd-da7ee2c07713)
 ### Deliverable 5
