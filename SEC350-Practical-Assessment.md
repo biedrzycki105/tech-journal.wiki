@@ -1,5 +1,6 @@
 ## Deliverables
 ### Deliverable 1
+![image](https://github.com/biedrzycki105/tech-journal/assets/90063737/f4ef8f26-7f71-472c-95f7-6a67ebd29358)
 ### Deliverable 2
 ### Deliverable 3
 ### Deliverable 4
