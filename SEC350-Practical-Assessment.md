@@ -2,8 +2,10 @@
 ### Deliverable 1
 ![image](https://github.com/biedrzycki105/tech-journal/assets/90063737/f4ef8f26-7f71-472c-95f7-6a67ebd29358)
 ### Deliverable 2
+![image](https://github.com/biedrzycki105/tech-journal/assets/90063737/a87f9c3b-15d9-4508-9692-40c2d5d1ba77)
 ### Deliverable 3
 ### Deliverable 4
+![image](https://github.com/biedrzycki105/tech-journal/assets/90063737/0071c865-e96e-4dc3-bcfd-da7ee2c07713)
 ### Deliverable 5
 ### Deliverable 6
 ![image](https://github.com/biedrzycki105/tech-journal/assets/90063737/ddfa6dd8-a42d-49b4-8cf4-ca2733e7018e)
