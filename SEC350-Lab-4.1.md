@@ -108,7 +108,8 @@ DMZ-to-LAN
 ## Deliverables
 * Deliverable 1
   * ![image](https://github.com/biedrzycki105/tech-journal/assets/90063737/91065dbe-9df3-4f9b-9d26-a0f857c5c526)
-* Deliverable 2:  Take a screenshot similar to the one below that shows a failed wget or curl (1) followed by a successful connection to your web server. Make sure you've deleted the default welcome.conf file, you've restarted httpd and have added a simple index.html banner as shown in (2). 
+* Deliverable 2
+  * ![image](https://github.com/biedrzycki105/tech-journal/assets/90063737/b082b8c7-4798-4259-9352-7b3c1ff505c0)
 * Deliverable 3:  Provide a screenshot similar to the one above of /var/log/messages on fw01 that shows a drop message like the one below, make sure you select the message that indicated PROTO=TCP and DPT=1514 or 1515
 * Deliverable 4.  Provide a screenshot of your new LAN-to-DMZ rule 1 that allows established connections back through the LAN-to-DMZ firewall.
 * Deliverable 5:  Submit a screenshot showing a LAN-TO-WAN browsing session between wks01 and champlain.edu
