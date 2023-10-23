@@ -9,3 +9,4 @@
 ### Deliverable 8
 ### Deliverable 9
 ### Deliverable 10
+[edge01-conifgs](https://raw.githubusercontent.com/biedrzycki105/tech-journal/main/SEC-350/fw-configs/edge01-conifgs)
