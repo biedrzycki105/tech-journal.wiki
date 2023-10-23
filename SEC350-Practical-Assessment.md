@@ -18,5 +18,4 @@
 ### Deliverable 9
 ![image](https://github.com/biedrzycki105/tech-journal/assets/90063737/a9d10093-e2bc-45fa-9639-8c8fc99847d3)
 ### Deliverable 10
-* [edge01-configs](https://raw.githubusercontent.com/biedrzycki105/tech-journal/main/SEC-350/fw-configs/edge01-configs)
-* [edge01-config.boot](https://raw.githubusercontent.com/biedrzycki105/tech-journal/main/SEC-350/fw-configs/edge01-config.boot)
+* 
