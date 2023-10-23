@@ -87,6 +87,16 @@
 DMZ-to-LAN
 * Step 6: Allow Wazuh agent communications
   * The following firewall rule allows 1514,1515 TCP through the DMZ-to-LAN firewall.
+  * ```
+    set firewall name DMZ-to-LAN rule 10 action accept
+    set firewall name DMZ-to-LAN rule 10 description "Allow Wazuh from DMZ to LAN"
+    set firewall name DMZ-to-LAN rule 10 destination address 172.16.200.10
+    set firewall name DMZ-to-LAN rule 10 destination port 1514
+    set firewall name DMZ-to-LAN rule 10 destination port 1515
+    set firewall name LAN-to-DMZ rule 1 action accept
+    set firewall name LAN-to-DMZ rule 1 state established enable
+
+    ```
 * Step 7: Allowing established wazuh traffic back
   * Try finding LAN-to-DMZ traffic that has been dropped that has a SPT=1514,1515. This is a tcp connection, so we need to allow established back through the related firewall (LAN-to-DMZ)
 * Step 8: Configure LAN-TO-WAN Firewall
