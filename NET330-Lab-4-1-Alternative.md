@@ -22,6 +22,12 @@
 * Configure the message of the day as "Unauthorized access is forbidden"
 * Configure the password for privileged mode access as "cisco". The password must be md5 encrypted
 * Configure password encryption on the switch using the global configuration command
+  * ```
+    conf t
+    hostname Biedrzycki-SWITCH
+    banner motd #
+    
+    ```
 * Configure CONSOLE access with the following settings :
   * Login enabled
   * Password : set-a-password
