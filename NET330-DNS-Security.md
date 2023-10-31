@@ -4,7 +4,8 @@
     * In a recursive lookup, a client will request the IP address of a given domain from their local DNS server. That server will either have an answer, or it won’t. Recursive queries go from one server to another until an answer is received or the query is dropped. 
   * Iterative Queries
     * In an iterative lookup, a client will request the IP address of a given domain from their DNS server. If the requested domain name (sales.erik.com) is not locally stored on the local DNS server, it will query the root DNS server. The root DNS server has records of TLD servers and will then tell the local DNS server to query the TLD server (.com). The TLD server then tells the local DNS server to query the correct Authoritative DNS server (.erik.com).
-![image](https://github.com/biedrzycki105/tech-journal/assets/90063737/90d057e6-7918-4496-8142-073ff89fe84c)
+
+  * ![image](https://github.com/biedrzycki105/tech-journal/assets/90063737/90d057e6-7918-4496-8142-073ff89fe84c)
 
 * DNS Security
   * What type of attack can occur as a result of enabling DNS recursion on a DNS server?
