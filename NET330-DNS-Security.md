@@ -1,3 +1,4 @@
+### DNS Security
 * Recursive vs Iterative DNS Queries
   * Recursive Queries
     * In a recursive lookup, a client will request the IP address of a given domain from their local DNS server. That server will either have an answer, or it won’t. Recursive queries go from one server to another until an answer is received or the query is dropped. 
