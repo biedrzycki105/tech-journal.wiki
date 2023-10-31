@@ -106,5 +106,8 @@ Counseling | 10.112.7.0 | 150 | /24 | 107 | 10.112.7.1 | 10.112.7.254 | 10.112.7
 * Bonus Activities
   * Finish South Wing
   * Configuring Counseling Center Edge Switch and clients
+    * ![image](https://github.com/biedrzycki105/tech-journal/assets/90063737/b607a2c6-96cb-41b4-8fa2-aa42a3dac1b5)
   * Add additional servers to data center (web...) and configure DNS records
+    * ![image](https://github.com/biedrzycki105/tech-journal/assets/90063737/d4a2735b-92b5-4be8-bebe-ac9dded63f8b)
   * Submit screenshots of any additional configuration
+    * ![image](https://github.com/biedrzycki105/tech-journal/assets/90063737/cc375c3f-bbf6-4384-9829-7a303b71455a)
