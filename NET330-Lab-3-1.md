@@ -9,11 +9,13 @@
 * Important NOTE: The MGMT VLAN is Vlan 1 - the default vlan on the switch. The VLAN 1 interface is disabled (shutdown) by default. From the VLAN 1 interface config in the CLI, you must issue the following command after you enter the IP address and mask:
   * ```
     int vlan 1
-    no shutdown
+    ip addr 10.31.11.1 255.255.255.0
+    no shut
     ```
 * Connect your server (F0) to East Core on F0/3.
 * You should be able to ping from your server to the router and other IP's on the network.
 * Submit screenshot of successful ping
+  * ![image](https://github.com/biedrzycki105/tech-journal/assets/90063737/bae37475-2cd3-4a0f-9436-27452e007a99)
 
 ## Step-by-step
 
