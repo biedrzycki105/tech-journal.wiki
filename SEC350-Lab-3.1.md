@@ -15,3 +15,5 @@
 * ![image](https://github.com/biedrzycki105/tech-journal/assets/90063737/eee748ea-1f7f-4a37-a5c9-eb6f3922347f)
 ### Deliverable 6
 * ![image](https://github.com/biedrzycki105/tech-journal/assets/90063737/ca97fd17-ec14-4a50-8e4d-e206d4bd8f31)
+### Deliverable 7
+* [Firewall Configs](https://github.com/biedrzycki105/tech-journal/tree/main/SEC-350/fw-configs)
