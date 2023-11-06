@@ -4,7 +4,7 @@ https://www.tangramvision.com/blog/exploring-ansible-via-setting-up-a-wireguard-
 ## Step-by-step
 * Create an Ansible Controller
 * Create vpn-inventory.yml file
-  * This file will define `windows-peers`, `linux-peers` and the `vpn-server`. There will be vars set for each group. 
+  * This file will define `vyos`, `windows-peers`, `linux-peers` and the `vpn-server`. There will be vars set for each group. 
   * ```
     vpn-server:
       hosts:
