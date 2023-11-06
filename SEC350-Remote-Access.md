@@ -32,4 +32,4 @@ https://www.tangramvision.com/blog/exploring-ansible-via-setting-up-a-wireguard-
 * Add Peer
   * Target: linux-peer
   * What this playbook needs to do:
-    * 
+    * Install Wireguard
