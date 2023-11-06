@@ -23,3 +23,4 @@
   * `ssh -L <local-port>:<remote-box-ip>:<rdp-port> <ssh-server-user>@<remote-network-public-ip>`
   * This uses the ssh command to forward all connections to the local host on the local port to the remote host on the remote port. It uses a remote SSH server instead of a local one. For this lab the command was:
     * `ssh -L 127.0.0.1:8888:172.16.200.11:3389 erik@10.0.17.111` 
+  * Since all connections to 127.0.0.1:8888 are being forwarded to 172.16.200.11:3389, on traveler, run RDP and connect to 127.0.0.1:8888 and log in with your MGMT02 credentials
