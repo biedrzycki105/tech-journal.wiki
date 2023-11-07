@@ -3,6 +3,7 @@
 https://www.tangramvision.com/blog/exploring-ansible-via-setting-up-a-wireguard-vpn#wireguard-server-setup
 ## Step-by-step
 * Create an Ansible Controller
+* Create firewall rules to allow ansible to SSH to each box
 * Create vpn-inventory.yml file
   * This file will define `vyos`, `windows-peers`, `linux-peers` and the `vpn-server`. There will be vars set for each group. 
   * ```
@@ -18,7 +19,14 @@ https://www.tangramvision.com/blog/exploring-ansible-via-setting-up-a-wireguard-
       hosts:
     windows-peers:
       hosts:
+    
+    vars:
+      ansible_user: erik
+      ansible_method: ssh
+      ansible_ssh_port: ####
+      ansible_ssh_pass: <use ansible vault>
     ```
+* 
 ### Playbooks
 * Wireguard Server Setup
   * Target: vpn-server
