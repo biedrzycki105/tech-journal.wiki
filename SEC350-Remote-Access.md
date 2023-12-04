@@ -1,6 +1,5 @@
 ## Summary
 * Setting up a WireGuard VPN via an Ansible playbook
-https://www.tangramvision.com/blog/exploring-ansible-via-setting-up-a-wireguard-vpn#wireguard-server-setup
 ## Step-by-step
 * Create an Ansible Controller
 * Create firewall rules to allow ansible to SSH to each box
