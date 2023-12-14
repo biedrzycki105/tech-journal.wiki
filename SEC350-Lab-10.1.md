@@ -45,11 +45,28 @@
         commit
         save
         ```
-    * Allow connections via all the ports in the port group from MGMT network to LAN
+    * Allow connections via all the ports in the port group from LAN to MGMT
       * ```
-        set firewall name MGMT-to-LAN
+        set firewall name LAN-to-MGMT rule 30 action accept
+        set firewall name LAN-to-MGMT rule 30 description "Allow UDP ports for ADDS from LAN to MGMT"
+        set firewall name LAN-to-MGMT rule 30 destination port-group PORT-UDP-ADDS
+        set firewall name LAN-to-MGMT rule 30 destination address 172.16.200.11
+        set firewall name LAN-to-MGMT rule 30 destination protocol udp
+        
+        
+        set firewall name LAN-to-MGMT rule 40 action accept
+        set firewall name LAN-to-MGMT rule 40 description "Allow TCP ports for ADDS from LAN to MGMT"
+        set firewall name LAN-to-MGMT rule 40 destination port-group PORT-TCP-ADDS
+        set firewall name LAN-to-MGMT rule 40 destination address 172.16.200.11
+        set firewall name LAN-to-MGMT rule 40 destination protocol tcp
         ```
-
+* Add WKS01 as Wazuh Agent
+  * Make sure to allow connections with destination 1514-1516/tcp and address 172.16.200.10 on all necessary firewalls (DMZ-to-LAN, LAN-to-MGMT)
+  * Powershell on WKS01:
+    * ```
+      Invoke-WebRequest -Uri https://packages.wazuh.com/4.x/windows/wazuh-agent-4.3.11-1.msi -OutFile ${env:tmp}\wazuh-agent-4.3.11.msi; msiexec.exe /i ${env:tmp}\wazuh-agent-4.3.11.msi /q WAZUH_MANAGER='172.16.200.10' WAZUH_REGISTRATION_SERVER='172.16.200.10' WAZUH_AGENT_GROUP='windows' 
+      ```
+    
 
 ## Deliverables
 ### Deliverable 1
