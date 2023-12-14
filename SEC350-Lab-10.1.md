@@ -8,6 +8,8 @@
       Add-WindowsFeature AD-Domain-Services
       Add-WindowsCapability –Online –Name "Rsat.ActiveDirectory.DS-LDS.Tools~~~~0.0.1.0"
       Install-ADDSForest -DomainName erik.local -InstallDNS
+      Add-DnsServerPrimaryZone -NetworkID "172.16.200.0/28" -ReplicationScope "Domain"
+      Add-DnsServerPrimaryZone -NetworkID "172.16.150.0/24" -ReplicationScope "Domain"
       ```
 * Make and Apply VyOS Port Group
   * On FW-MGMT:
@@ -45,8 +47,11 @@
         ```
     * Allow connections via all the ports in the port group from MGMT network to LAN
       * ```
-        
+        set firewall name MGMT-to-LAN
         ```
 
 
 ## Deliverables
+### Deliverable 1
+### Deliverable 1
+### Deliverable 1
