@@ -62,7 +62,7 @@
         ```
 * Add WKS01 as Wazuh Agent
   * Make sure to allow connections with destination 1514-1516/tcp and address 172.16.200.10 on all necessary firewalls (DMZ-to-LAN, LAN-to-MGMT)
-  * Powershell on WKS01:
+  * Powershell on WKS01 and MGMT02:
     * ```
       Invoke-WebRequest -Uri https://packages.wazuh.com/4.x/windows/wazuh-agent-4.3.11-1.msi -OutFile ${env:tmp}\wazuh-agent-4.3.11.msi; msiexec.exe /i ${env:tmp}\wazuh-agent-4.3.11.msi /q WAZUH_MANAGER='172.16.200.10' WAZUH_REGISTRATION_SERVER='172.16.200.10' WAZUH_AGENT_GROUP='windows'
       NET START WazuhSvc 
@@ -73,8 +73,15 @@
 ### Deliverable 1
 ![image](https://github.com/biedrzycki105/tech-journal/assets/90063737/5a241530-742c-4882-855d-552ac6c8c69f)
 ### Deliverable 2
+![image](https://github.com/biedrzycki105/tech-journal/assets/90063737/281cf4ea-bdda-41c5-925d-de7298885a51)
 ### Deliverable 3
+![image](https://github.com/biedrzycki105/tech-journal/assets/90063737/661aed9e-073e-46a6-a1d3-e2fc15e5a920)
 ### Deliverable 4
+![image](https://github.com/biedrzycki105/tech-journal/assets/90063737/c594bde6-f9f9-4f05-8c10-8f83c38c6a01)
 ### Deliverable 5
+![image](https://github.com/biedrzycki105/tech-journal/assets/90063737/e89c378a-2c73-44d1-9396-78615e036eb3)
+![image](https://github.com/biedrzycki105/tech-journal/assets/90063737/4a351739-33fe-4c06-94a3-9d6770f4e690)
 ### Deliverable 6
-### Deliverable 7
+![image](https://github.com/biedrzycki105/tech-journal/assets/90063737/89fedb5e-2365-4e36-a166-e63f03b11052)
+
+
