@@ -64,12 +64,14 @@
   * Make sure to allow connections with destination 1514-1516/tcp and address 172.16.200.10 on all necessary firewalls (DMZ-to-LAN, LAN-to-MGMT)
   * Powershell on WKS01:
     * ```
-      Invoke-WebRequest -Uri https://packages.wazuh.com/4.x/windows/wazuh-agent-4.3.11-1.msi -OutFile ${env:tmp}\wazuh-agent-4.3.11.msi; msiexec.exe /i ${env:tmp}\wazuh-agent-4.3.11.msi /q WAZUH_MANAGER='172.16.200.10' WAZUH_REGISTRATION_SERVER='172.16.200.10' WAZUH_AGENT_GROUP='windows' 
+      Invoke-WebRequest -Uri https://packages.wazuh.com/4.x/windows/wazuh-agent-4.3.11-1.msi -OutFile ${env:tmp}\wazuh-agent-4.3.11.msi; msiexec.exe /i ${env:tmp}\wazuh-agent-4.3.11.msi /q WAZUH_MANAGER='172.16.200.10' WAZUH_REGISTRATION_SERVER='172.16.200.10' WAZUH_AGENT_GROUP='windows'
+      NET START WazuhSvc 
       ```
     
 
 ## Deliverables
 ### Deliverable 1
+![image](https://github.com/biedrzycki105/tech-journal/assets/90063737/5a241530-742c-4882-855d-552ac6c8c69f)
 ### Deliverable 2
 ### Deliverable 3
 ### Deliverable 4
