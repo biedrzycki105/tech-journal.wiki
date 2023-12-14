@@ -1,5 +1,7 @@
 ## Summary
 ## Step-by-step
+
+### Building a Domain and Adding a PC to it
 * Install ADDS
   * On MGMT02
     * ```
@@ -10,6 +12,40 @@
 * Make and Apply VyOS Port Group
   * On FW-MGMT:
     * Make the port group
+```
+firewall {
+     group {
+         port-group PORT-TCP-ADDS {
+             description "All TCP ports for Active Directory"
+             port 53
+             port 80
+             port 88
+             port 135
+             port 137-138
+             port 389
+             port 443
+             port 445
+             port 464
+             port 636
+             port 3268-3269
+         }
+         port-group PORT-UDP-ADDS {
+             description "All UDP ports for Active Directory"
+             port 53
+             port 80
+             port 88
+             port 135
+             port 137-138
+             port 389
+             port 443
+             port 445
+             port 464
+             port 636
+             port 3268-3269
+         }
+     }
+
+```
       * ```
         set firewall group port-group PORT-TCP-ADDS description "All TCP ports for Active Directory"
         set firewall group port-group PORT-TCP-ADDS port 53
