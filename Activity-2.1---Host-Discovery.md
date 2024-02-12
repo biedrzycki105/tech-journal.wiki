@@ -51,4 +51,4 @@
 * fping
   * -g - declare a start and end address for fping
   * -a - only show alive hosts
-  * -q - do not show 
+  * -q - do not show per-target results
