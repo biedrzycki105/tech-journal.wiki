@@ -20,6 +20,11 @@
 
 ### Deliverable 3
 * Write the same script but using the tool fping. This one-liner does the exact same thing as the script above.
+  * ```
+    #!/bin/bash
+    outfile=../output/fping_sweep-$(date +%d-%m-%y-%s).txt
+    fping -g $1.2 $1.50 -aq >> $outfile
+    ``` 
   * ![image](https://github.com/biedrzycki105/tech-journal/assets/90063737/982110ad-649a-416d-ba1a-f10dc027bdbe)
 
 ### Deliverable 4
