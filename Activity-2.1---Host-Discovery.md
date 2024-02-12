@@ -28,6 +28,27 @@
   * ![image](https://github.com/biedrzycki105/tech-journal/assets/90063737/982110ad-649a-416d-ba1a-f10dc027bdbe)
 
 ### Deliverable 4
+* Use nmap -sn to scan 10.0.5.21
+  * ![image](https://github.com/biedrzycki105/tech-journal/assets/90063737/7d1f2f27-5216-45b2-8585-76b5a160ca7e)
 ### Deliverable 5
 ### Deliverable 6
 ### Deliverable 7
+* date
+  * %D - Display date as mm/dd/yy.       
+  * %d - Display the day of the month (01 to 31).       
+  * %a - Displays the abbreviated name for weekdays (Sun to Sat).
+  * %A - Displays full weekdays (Sunday to Saturday).
+  * %h - Displays abbreviated month name (Jan to Dec).
+  * %b - Displays abbreviated month name (Jan to Dec).
+  * %B - Displays full month name(January to December).
+  * %m - Displays the month of year (01 to 12).
+  * %y - Displays last two digits of the year(00 to 99).
+  * %Y - Display four-digit year. 
+  * %T - Display the time in 24 hour format as HH:MM:SS.
+  * %H - Display the hour.
+  * %M - Display the minute.
+  * %S - Display the seconds.
+* fping
+  * -g - declare a start and end address for fping
+  * -a - only show alive hosts
+  * -q - do not show 
