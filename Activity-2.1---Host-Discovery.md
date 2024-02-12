@@ -18,8 +18,9 @@
   * ![image](https://github.com/biedrzycki105/tech-journal/assets/90063737/ab6083b6-a2fb-4c46-a892-2fba40c3514b)
   * ![image](https://github.com/biedrzycki105/tech-journal/assets/90063737/ab609c19-738d-439b-8656-2b8f5872c07c)
 
-
 ### Deliverable 3
+* ![image](https://github.com/biedrzycki105/tech-journal/assets/90063737/982110ad-649a-416d-ba1a-f10dc027bdbe)
+
 ### Deliverable 4
 ### Deliverable 5
 ### Deliverable 6
