@@ -31,7 +31,21 @@
 * Use nmap -sn to scan 10.0.5.21
   * ![image](https://github.com/biedrzycki105/tech-journal/assets/90063737/7d1f2f27-5216-45b2-8585-76b5a160ca7e)
 ### Deliverable 5
+* Using nmap -sn uses a few other protocols in addition to ICMP for this ping scan. This scan uses TCP, ICMP, and DNS.
+  * ![image](https://github.com/biedrzycki105/tech-journal/assets/90063737/fac91b95-75cb-463d-a982-85039e7e341b)
 ### Deliverable 6
+* Write the same type of script as before using nmap instead of ping or fping
+  * ```
+    #!/bin/bash
+    outfile=../output/nmap_sweep-$(date +%d-%m-%y-%H%M%S).txt
+
+    for ip in $(seq 2 50); do 
+    echo "Pinging $1.$ip..."
+    nmap -n -sn $1.$ip -oG - | awk '/Up$/{print $2}' >> $outfile 
+    done
+    ```
+  * ![image](https://github.com/biedrzycki105/tech-journal/assets/90063737/c58f0193-0739-4160-a7f7-586babea322d)
+
 ### Deliverable 7
 * date
   * %D - Display date as mm/dd/yy.       
