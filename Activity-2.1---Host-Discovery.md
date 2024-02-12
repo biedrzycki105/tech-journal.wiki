@@ -15,7 +15,10 @@
     ping -c 1 $1.$ip | grep "64 bytes" | awk '{print $4}' | cut -d ":" -f1 >> $outfile
     done
     ``` 
-* 
+  * ![image](https://github.com/biedrzycki105/tech-journal/assets/90063737/ab6083b6-a2fb-4c46-a892-2fba40c3514b)
+  * ![image](https://github.com/biedrzycki105/tech-journal/assets/90063737/ab609c19-738d-439b-8656-2b8f5872c07c)
+
+
 ### Deliverable 3
 ### Deliverable 4
 ### Deliverable 5
