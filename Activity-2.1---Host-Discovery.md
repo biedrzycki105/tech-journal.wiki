@@ -1,5 +1,21 @@
+## Summary
+* In this activity you are going to enumerate the hosts in our target network 10.0.5.0/24 using various techniques beginning with "living-off-the-land techniques" and then by adding tools to the mix.  You may work with your teammates to come up with the solution but you will execute the solution in your own environment and submit your own results as deliverables.
+## Activity
 ### Deliverable 1
+* Ping 10.0.5.21. Show ICMP packets in Wireshark.
+* ![image](https://github.com/biedrzycki105/tech-journal/assets/90063737/baa176f2-946e-4973-b918-67d65a7debf4)
 ### Deliverable 2
+* Write a script to ping all addresses 10.0.5.2 through 10.0.5.50 and list all the live hosts in a file called sweep.txt
+  * ```
+    #!/bin/bash
+    outfile=../output/sweep-$(date +%d-%m-%y-%s).txt
+
+    for ip in $(seq 2 50); do 
+    echo "Pinging $1.$ip..."
+    ping -c 1 $1.$ip | grep "64 bytes" | awk '{print $4}' | cut -d ":" -f1 >> $outfile
+    done
+    ``` 
+* 
 ### Deliverable 3
 ### Deliverable 4
 ### Deliverable 5
