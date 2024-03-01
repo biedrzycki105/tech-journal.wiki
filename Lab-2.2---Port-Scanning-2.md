@@ -42,7 +42,8 @@
 
 ### Deliverable 9
 * `sudo nmap -A 10.0.17.151 -p 135,139,445,3389`
-  * 
+  * ![image](https://github.com/biedrzycki105/tech-journal/assets/90063737/af62f025-1209-485b-b8dc-d8e874191019)
+
 
 
 
