@@ -25,6 +25,6 @@
 * Without Sudo
   * ![image](https://github.com/biedrzycki105/tech-journal/assets/90063737/521edec7-df91-4834-a303-700719aead6e)
 ### Deliverable 6
-* 
+* There is no ICMP ping when you use the -Pn flag. The -Pn flag tells nmap to ignore checking if the host is up before scanning ports.
 ### Deliverable 7
 * ![image](https://github.com/biedrzycki105/tech-journal/assets/90063737/dbe44469-27b6-4f1a-8e54-2eb36ff7c3e0)
