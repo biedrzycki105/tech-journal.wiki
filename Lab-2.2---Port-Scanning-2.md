@@ -22,4 +22,29 @@
 ### Deliverable 3
 * Initiate an RDP connection on kali01: `xfreerdp /u:<username> /v:<ip_address>`
   * ![image](https://github.com/biedrzycki105/tech-journal/assets/90063737/5ea9add1-e1a7-4ff3-a491-4e00618ba59d)
+### Deliverable 4
+* `sudo nmap -sV 10.0.17.151 -p 3389`
+  * ![image](https://github.com/biedrzycki105/tech-journal/assets/90063737/85d6f0a9-2117-4874-bb8c-3a52eee8ca90)
+### Deliverable 5
+* `sudo nmap -A 10.0.17.151 -p 3389`
+  * ![image](https://github.com/biedrzycki105/tech-journal/assets/90063737/27f5960a-fe0f-4eda-9ff8-a42148edb25c)
+### Deliverable 6
+* Scan ports 1-6000
+  * ![image](https://github.com/biedrzycki105/tech-journal/assets/90063737/c7daeac0-e638-4a0b-b6b2-9cc850d80e76)
+### Deliverable 7
+* On win10 turn on Network Discovery and File/Printer Sharing
+* Scan ports 1-6000 again
+  * ![image](https://github.com/biedrzycki105/tech-journal/assets/90063737/9e885204-8813-47f3-92e9-c83d3861c63c)
+### Deliverable 8
+* `sudo nmap -sV 10.0.17.151 -p 135,139,445,3389`
+  * ![image](https://github.com/biedrzycki105/tech-journal/assets/90063737/123c4082-b51e-4684-aab8-e36c3d576e8e)
+
+
+### Deliverable 9
+* `sudo nmap -A 10.0.17.151 -p 135,139,445,3389`
+  * 
+
+
+
+
 
