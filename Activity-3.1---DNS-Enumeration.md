@@ -24,7 +24,7 @@
 
     echo "dns resolution for $network"
     for ip in $(seq 1 254); do
-       ipaddr="$1.$ip"
+       ipAddr="$1.$ip"
        nslookup $ipAddr $dnsServer | grep name
     done
     ```
