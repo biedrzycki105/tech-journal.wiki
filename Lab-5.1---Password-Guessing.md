@@ -94,6 +94,15 @@ Run rsmangler on each list - in the interest of time
 
 ### Deliverable 5
 * For at least 3 shire staff, bypass authentication on the protected directory using the tool of your choice. Provide screenshot(s) showing the tool execution and the guessed password. (Make sure you validate all of these work)
+* ![image](https://github.com/biedrzycki105/tech-journal/assets/90063737/c67afe2c-a663-4047-b012-ced74bd31643)
+* ![image](https://github.com/biedrzycki105/tech-journal/assets/90063737/3e644f9e-0949-4774-9606-ebe78ee6aa89)
+* ![image](https://github.com/biedrzycki105/tech-journal/assets/90063737/fdc42242-19db-4412-9548-ab7341aa4aa0)
+* ![image](https://github.com/biedrzycki105/tech-journal/assets/90063737/41e628e4-524d-4bc0-9172-70878447188a)
+* ![image](https://github.com/biedrzycki105/tech-journal/assets/90063737/8d9f3eff-8aa2-4436-b895-9e8b0e34c0b7)
+
+
+
+
 
 **Brute Forcing System Accounts**
 
